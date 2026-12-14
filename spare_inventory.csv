@@ -1,0 +1,26 @@
+Part_ID,Part_Name,Mapped_Assets,Current_Stock,Min_Stock,Unit_Cost,Vendor,Lead_Time_Days
+P001,Bearing 6205,"M001,M002,M014",4,10,1250,Bearing Suppliers Ltd,7
+P002,V-Belt A-48,"M006,M008",2,6,450,BeltCo India,5
+P003,Hydraulic Filter,"M005,M012",6,8,980,FilterTech,10
+P004,Proximity Sensor,"M009,M002",8,5,1850,SensorWorld,12
+P005,Air Filter,"M004,M011",3,5,720,FilterTech,4
+P006,Motor Brush Set,"M001,M003",0,4,650,ElectroParts,9
+P007,Coolant Pump Seal,"M007,M001",5,6,1100,SealPro,8
+P008,PLC Relay,"M003,M008",12,6,2400,ElectroParts,14
+P009,Gear Oil 20L,"M002,M006,M014",9,10,3200,LubeIndia,3
+P010,Heater Coil,"M012,M003",1,3,5400,HeatEquip,15
+P011,Conveyor Roller,M006,7,8,2100,BeltCo India,6
+P012,Solenoid Valve,"M005,M008",4,5,1650,ValveCorp,11
+P013,Thermocouple,M012,2,4,950,HeatEquip,7
+P014,Chain Link Set,"M006,M008",10,6,1350,BeltCo India,5
+P015,Control Panel Fuse,"M001,M003,M009",15,10,180,ElectroParts,2
+P016,Pneumatic Cylinder,M005,1,3,4800,ValveCorp,13
+P017,Cutting Tool Insert,"M001,M002",20,25,850,ToolMaster,4
+P018,Compressor Oil Filter,M004,2,5,1150,FilterTech,6
+P019,Servo Motor Cable,M009,1,2,6800,ElectroParts,18
+P020,Safety Door Switch,"M003,M009",6,4,1250,SensorWorld,9
+P021,Water Pump Impeller,M007,3,4,2900,SealPro,10
+P022,Pressure Gauge,"M004,M012",8,5,780,ValveCorp,5
+P023,Lubrication Nozzle,"M014,M002",11,8,320,LubeIndia,4
+P024,Servo Drive Belt,M009,0,3,2250,BeltCo India,16
+P025,Boiler Safety Valve,M015,1,2,8900,ValveCorp,20

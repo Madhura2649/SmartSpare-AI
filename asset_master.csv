@@ -1,0 +1,16 @@
+Asset_ID,Machine_Name,Line,Criticality,Install_Year,Age_Years
+M001,CNC Milling Machine,Line 1,A,2019,7
+M002,CNC Lathe,Line 1,A,2020,6
+M003,Injection Moulding,Line 2,A,2018,8
+M004,Air Compressor,Utility,A,2017,9
+M005,Hydraulic Press,Line 2,B,2021,5
+M006,Conveyor Belt System,Line 1,B,2020,6
+M007,Cooling Pump,Utility,B,2022,4
+M008,Packaging Machine,Line 3,B,2019,7
+M009,Welding Robot,Line 3,C,2021,5
+M010,Drilling Machine,Line 2,C,2020,6
+M011,Generator 250kVA,Utility,A,2018,8
+M012,Furnace,Line 2,A,2017,9
+M013,Forklift,Logistics,C,2022,4
+M014,Grinding Machine,Line 1,B,2019,7
+M015,Boiler,Utility,A,2016,10

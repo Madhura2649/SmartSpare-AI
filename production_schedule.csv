@@ -1,0 +1,15 @@
+Date,Line,Production_Load,Target_Percent
+2026-12-15,Line 3,Medium,98
+2026-12-16,Line 3,High,86
+2026-12-17,Line 3,High,84
+2026-12-18,Line 3,Low,89
+2026-12-19,Line 2,Low,87
+2026-12-20,Line 1,Low,84
+2026-12-21,Line 3,High,83
+2026-12-22,Line 3,Low,89
+2026-12-23,Line 2,High,89
+2026-12-24,Line 1,Low,93
+2026-12-25,Line 3,High,81
+2026-12-26,Line 1,Low,92
+2026-12-27,Line 1,Low,83
+2026-12-28,Line 2,Medium,91
